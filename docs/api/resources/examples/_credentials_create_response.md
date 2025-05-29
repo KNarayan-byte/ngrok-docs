@@ -5,11 +5,11 @@
 ```json
 {
   "acl": [],
-  "created_at": "2025-05-15T18:01:14Z",
+  "created_at": "2025-05-29T10:06:47Z",
   "description": "development cred for alan@example.com",
-  "id": "cr_2x8uZ7dkc6ZNvMnX4mc1G8Qe7lm",
-  "owner_id": "usr_2x8uZ0iXIv189UIvRlIrkxe9iVs",
-  "token": "2x8uZ7dkc6ZNvMnX4mc1G8Qe7lm_7DR3tacucJngz2xg7PbZ",
-  "uri": "https://api.ngrok.com/credentials/cr_2x8uZ7dkc6ZNvMnX4mc1G8Qe7lm"
+  "id": "cr_2xlWavyhkounim0lKF6T0QJI5fb",
+  "owner_id": "usr_2xlWanlpQheXODek0sjNrNzLBwv",
+  "token": "2xlWavyhkounim0lKF6T0QJI5fb_5N1jyGUAcv6Hz1rzVCAjJ",
+  "uri": "https://api.ngrok.com/credentials/cr_2xlWavyhkounim0lKF6T0QJI5fb"
 }
 ```

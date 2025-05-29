@@ -7,12 +7,12 @@
   "enabled": true,
   "ip_policies": [
     {
-      "id": "ipp_2x8uc3StPuzRDqbluFnPjQHtD1s",
-      "uri": "https://api.ngrok.com/ip_policies/ipp_2x8uc3StPuzRDqbluFnPjQHtD1s"
+      "id": "ipp_2xlWe3ChVM1zBCRrCn82t3icAbe",
+      "uri": "https://api.ngrok.com/ip_policies/ipp_2xlWe3ChVM1zBCRrCn82t3icAbe"
     },
     {
-      "id": "ipp_2x8uc5vfFYaFcikwn2qEXV3YIyO",
-      "uri": "https://api.ngrok.com/ip_policies/ipp_2x8uc5vfFYaFcikwn2qEXV3YIyO"
+      "id": "ipp_2xlWdwCHnZUxH9yXGQNxhV3PV15",
+      "uri": "https://api.ngrok.com/ip_policies/ipp_2xlWdwCHnZUxH9yXGQNxhV3PV15"
     }
   ]
 }

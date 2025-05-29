@@ -6,13 +6,13 @@
 {
   "action": "allow",
   "cidr": "212.3.15.0/24",
-  "created_at": "2025-05-15T18:01:34Z",
+  "created_at": "2025-05-29T10:07:08Z",
   "description": "nyc office",
-  "id": "ipr_2x8ubepXxNndDbAmWOdKpAUphF6",
+  "id": "ipr_2xlWdemh436wl8weuJPqEjKvnlA",
   "ip_policy": {
-    "id": "ipp_2x8ubh61Cct1dWhck70oXiEPfaS",
-    "uri": "https://api.ngrok.com/ip_policies/ipp_2x8ubh61Cct1dWhck70oXiEPfaS"
+    "id": "ipp_2xlWdfKOhElcSqJ6128ch3jKYNF",
+    "uri": "https://api.ngrok.com/ip_policies/ipp_2xlWdfKOhElcSqJ6128ch3jKYNF"
   },
-  "uri": "https://api.ngrok.com/ip_policy_rules/ipr_2x8ubepXxNndDbAmWOdKpAUphF6"
+  "uri": "https://api.ngrok.com/ip_policy_rules/ipr_2xlWdemh436wl8weuJPqEjKvnlA"
 }
 ```

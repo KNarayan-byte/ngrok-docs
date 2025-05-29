@@ -4,16 +4,16 @@
 
 ```json
 {
-  "created_at": "2025-05-15T18:01:35Z",
+  "created_at": "2025-05-29T10:07:09Z",
   "enforced": false,
-  "id": "ipx_2x8ublBDHoCNSdPwmVo07LYM80s",
+  "id": "ipx_2xlWdkcdzoaiucUjkIaVwgEN3RG",
   "ip_policies": [
     {
-      "id": "ipp_2x8uboQjsRPnr7OEuBfZcYllBnY",
-      "uri": "https://api.ngrok.com/ip_policies/ipp_2x8uboQjsRPnr7OEuBfZcYllBnY"
+      "id": "ipp_2xlWdg0oPiUzILUloHKYEYVQ1gn",
+      "uri": "https://api.ngrok.com/ip_policies/ipp_2xlWdg0oPiUzILUloHKYEYVQ1gn"
     }
   ],
   "type": "dashboard",
-  "uri": "https://api.ngrok.com/ip_restrictions/ipx_2x8ublBDHoCNSdPwmVo07LYM80s"
+  "uri": "https://api.ngrok.com/ip_restrictions/ipx_2xlWdkcdzoaiucUjkIaVwgEN3RG"
 }
 ```

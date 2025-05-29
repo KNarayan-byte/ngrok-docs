@@ -7,5 +7,5 @@ curl \
 -X GET \
 -H "Authorization: Bearer {API_KEY}" \
 -H "Ngrok-Version: 2" \
-https://api.ngrok.com/edges/tcp/edgtcp_2x8ucVbveYfLI0bz9kemDdjSo9r/ip_restriction
+https://api.ngrok.com/edges/tcp/edgtcp_2xlWeJH48d5l3bjAXenJz9w3QRi/ip_restriction
 ```

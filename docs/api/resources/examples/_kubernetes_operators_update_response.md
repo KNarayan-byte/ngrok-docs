@@ -13,7 +13,7 @@
     "endpoint_selectors": null,
     "ingress_endpoint": "connect.ngrok-endpoints.com:443"
   },
-  "created_at": "2025-05-15T18:01:41Z",
+  "created_at": "2025-05-29T10:07:15Z",
   "deployment": {
     "cluster_name": "",
     "name": "ngrok-operator",
@@ -24,14 +24,14 @@
   "enabled_features": [
     "ingress"
   ],
-  "id": "k8sop_2x8ucZV5JIVYL82gKrn0fJty8zG",
+  "id": "k8sop_2xlWeT4xtrFcHqDjs53OBFGyOJ7",
   "metadata": "{\"environment\": \"production\"}",
   "principal": {
-    "id": "usr_2x8uZ0iXIv189UIvRlIrkxe9iVs",
+    "id": "usr_2xlWanlpQheXODek0sjNrNzLBwv",
     "uri": ""
   },
   "region": "global",
-  "updated_at": "2025-05-15T18:01:41Z",
-  "uri": "https://api.ngrok.com/kubernetes_operators/k8sop_2x8ucZV5JIVYL82gKrn0fJty8zG"
+  "updated_at": "2025-05-29T10:07:15Z",
+  "uri": "https://api.ngrok.com/kubernetes_operators/k8sop_2xlWeT4xtrFcHqDjs53OBFGyOJ7"
 }
 ```
